@@ -30,7 +30,7 @@
 Yêu cầu: Windows 10/11, Windows PowerShell 5.1 (có sẵn trong Windows), OpenCode CLI.
 
 ```powershell
-git clone https://github.com/Gaorb80/opencode-cli-windows-notify.git
+git clone https://github.com/Lean-Duong/opencode-cli-windows-notify.git
 cd opencode-cli-windows-notify
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify.ps1
