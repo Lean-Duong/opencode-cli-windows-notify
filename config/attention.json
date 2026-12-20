@@ -1,0 +1,13 @@
+{
+  "notifications": false,
+  "sound": true,
+  "volume": 1.0,
+  "sounds": {
+    "default": "C:/Windows/Media/Windows Notify System Generic.wav",
+    "done": "C:/Windows/Media/Windows Notify System Generic.wav",
+    "question": "C:/Windows/Media/Windows Notify Messaging.wav",
+    "permission": "C:/Windows/Media/Windows Notify System Generic.wav",
+    "error": "C:/Windows/Media/Windows Critical Stop.wav",
+    "subagent_done": "C:/Windows/Media/Windows Notify Calendar.wav"
+  }
+}

@@ -1,0 +1,6 @@
+# Local / OS junk
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.DS_Store
